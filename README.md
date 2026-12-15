@@ -30,9 +30,9 @@ and GitHub collaboration workflows.
 ## Project Structure
 
 git-devops-workflow/
-├── README.md
-├── .gitignore
-├── src/
-├── docs/
+ - README.md
+ - .gitignore
+ - src/
+ - docs/
 
 
