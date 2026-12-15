@@ -24,3 +24,12 @@ Git tags identify project releases.
 - Used git add . to stage project files.
 - Created the initial commit.
 - Verified commit history using git log.
+
+## Git Branch Management
+
+- Created the dev branch.
+- Created the feature branch from dev.
+- Switched between Git branches.
+- Added a sample feature file.
+- Committed feature changes independently.
+- Verified branch information using git branch.
