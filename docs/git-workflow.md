@@ -43,3 +43,12 @@ Git tags identify project releases.
 - Pushed the dev branch to GitHub.
 - Pushed the feature branch to GitHub.
 - Verified remote branches.
+
+## Pull Request and Merge Workflow
+
+- Created a Pull Request from feature to dev.
+- Reviewed the proposed code changes.
+- Successfully merged feature into dev.
+- Created a Pull Request from dev to main.
+- Reviewed and merged development changes into main.
+- Verified the merged changes on GitHub.
