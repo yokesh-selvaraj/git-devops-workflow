@@ -43,3 +43,11 @@ Git tags identify project releases.
 - Pushed the dev branch to GitHub.
 - Pushed the feature branch to GitHub.
 - Verified remote branches.
+
+## Git Tags and Version Management
+
+- Created an annotated Git tag.
+- Assigned version v1.0.0.
+- Added a release description.
+- Pushed the tag to GitHub.
+- Verified the tag in the remote repository.
