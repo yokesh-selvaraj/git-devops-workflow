@@ -33,3 +33,13 @@ Git tags identify project releases.
 - Added a sample feature file.
 - Committed feature changes independently.
 - Verified branch information using git branch.
+
+## GitHub Repository Integration
+
+- Created a new GitHub repository.
+- Connected the local repository using Git remote.
+- Configured origin as the remote name.
+- Pushed the main branch to GitHub.
+- Pushed the dev branch to GitHub.
+- Pushed the feature branch to GitHub.
+- Verified remote branches.
